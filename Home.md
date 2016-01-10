@@ -7,7 +7,7 @@ another application's base Screen.
 * newTargetCheck unselected - browse for directory
 * newTargetCheck selected - browse for .caustic file
 
-
+Selecting new target will clear the targetFile for the session, a directory must be selected.
 
 ## Add
 
