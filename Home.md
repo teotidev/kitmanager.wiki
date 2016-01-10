@@ -1,13 +1,23 @@
 * This needs to be a self contained StackScreenNavigator that could be loaded into
 another application's base Screen.
 
-Screens
+# Screens
 
-- Target - find the targetFile and load slots
+## Setup
+* newTargetCheck unselected - browse for directory
+* newTargetCheck selected - browse for .caustic file
+
+
+
+## Add
+
+## Export
+
 - Slots - display used/unused slots for insert selection
 - Package - find .cpack manifest to load into session(1..*) kits to load in Kit screen
 - Kit - select the kit to load into selected slot
 
+## Notes
 
 - find target .caustic file (for now just supporting empty files, need to manage 2+ kits
   for kits IE BeatBox that need 2 slots to be filled)
